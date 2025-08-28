@@ -1,0 +1,24 @@
+.example-spacer {
+    flex: 1 1 auto;
+}
+
+span {
+    padding: 5px 5px;
+}
+
+img {
+    height: 50px;
+    width: 50px;
+}
+
+.menu-links {
+  display: flex;
+  gap: 20px;
+}
+
+
+a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}

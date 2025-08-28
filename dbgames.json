@@ -1,0 +1,53 @@
+{
+  "produtos": [
+    {
+      "id": "1",
+      "produto": "Medalha de Honra",
+      "descricao": "Guerra",
+      "foto": "medalhadehonra.png",
+      "preco": 500
+    },
+    {
+      "id": "2",
+      "produto": "Tomb Raider",
+      "descricao": "Aventura",
+      "foto": "tombraider.png",
+      "preco": 570
+    },
+    {
+      "id": "3",
+      "produto": "Mario Bros",
+      "descricao": "Aventura",
+      "foto": "jogo2.PNG",
+      "preco": 100
+    },
+    {
+      "id": "5",
+      "produto": "Mortal Kombat",
+      "descricao": "Luta ",
+      "foto": "MortalKombat.png",
+      "preco": "450"
+    },
+    {
+      "id": "6",
+      "produto": "Street Fighter 2",
+      "descricao": "Luta",
+      "foto": "streetfighter.png",
+      "preco": "1000"
+    },
+    {
+      "id": "7",
+      "produto": "Doom",
+      "descricao": "Aventura",
+      "foto": "doom.png",
+      "preco": "500"
+    },
+    {
+      "id": "8",
+      "produto": "Sonic",
+      "descricao": "Aventura",
+      "foto": "sonic.png",
+      "preco": "700"
+    }
+  ]
+}
